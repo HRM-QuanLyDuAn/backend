@@ -2,3 +2,4 @@
 
 Kiểm thử toàn diện & tối ưu hóa hiệu năng hệ thống (Backend).
 - [x] Kiểm thử tích hợp toàn bộ các API endpoints qua Postman / Supertest
+- [x] Kiểm tra cơ chế chống trùng lặp Idempotency trên giao dịch chi lương
