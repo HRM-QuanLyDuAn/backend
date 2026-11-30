@@ -6,3 +6,4 @@ Kiểm thử toàn diện & tối ưu hóa hiệu năng hệ thống (Backend).
 - [x] Kiểm tra tính toàn vẹn của tệp định nghĩa SOAP WSDL
 - [x] Tối ưu hóa thời gian phản hồi của API Gateway (timeout tối đa 5000ms)
 - [x] Tối ưu hóa bảo mật phiên cookie hrm-session và phân quyền RBAC
+- [x] Tối ưu hóa truy vấn dữ liệu và đóng gói Docker images tinh gọn
